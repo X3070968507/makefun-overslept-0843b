@@ -1,38 +1,60 @@
-"""The Funniest Excuse You Overslept With — make.fun one-liner entry.
+"""Oversleeping excuse, distilled to one punchy line.
 
-Writes the single entry line to /output/entry.txt
-(falling back to ./output/entry.txt when /output is not writable).
-Gate: exactly one line, 1-120 characters.
+This little program does exactly one job: it takes the excuse below,
+checks it fits the contest rules (a single line, no longer than 120
+characters), and saves it to entry.txt. It prefers /output/entry.txt
+and quietly falls back to ./output/entry.txt if that first spot is
+not writable on this machine.
 """
+
 import os
 import sys
 
-LINE = 'My alarm and I reached a ceasefire at 7am; sadly, the peace talks dragged on until noon.'
-MAX_CHARS = 120
+# The entry itself. Short, silly, and self-aware: the dream won.
+# (73 characters, comfortably inside the 120-character ceiling.)
+LINE = "I did not oversleep; my dreams held me hostage and negotiated until noon."
+
+CHAR_LIMIT = 120
 
 
-def validate(line: str) -> str:
-    line = line.strip()
-    if "\n" in line or "\r" in line:
-        raise ValueError("entry must be a single line")
-    if not 1 <= len(line) <= MAX_CHARS:
-        raise ValueError(f"entry must be 1-{MAX_CHARS} chars, got {len(line)}")
-    return line
+def validate(candidate):
+    """Return the cleaned line, or raise ValueError if it breaks a rule."""
+    cleaned = candidate.strip()
+    if "\n" in cleaned or "\r" in cleaned:
+        raise ValueError("only one line is allowed")
+    if len(cleaned) == 0:
+        raise ValueError("the line cannot be empty")
+    if len(cleaned) > CHAR_LIMIT:
+        raise ValueError(
+            "the line is %d characters; the limit is %d"
+            % (len(cleaned), CHAR_LIMIT)
+        )
+    return cleaned
 
 
-def main() -> int:
-    line = validate(LINE)
-    for target in ("/output/entry.txt", os.path.join("output", "entry.txt")):
+def save(line):
+    """Try each destination in order; return True once one succeeds."""
+    destinations = ["/output/entry.txt", os.path.join("output", "entry.txt")]
+    for path in destinations:
         try:
-            os.makedirs(os.path.dirname(target) or ".", exist_ok=True)
-            with open(target, "w", encoding="utf-8") as fh:
-                fh.write(line + "\n")
-            print(line)
-            return 0
+            folder = os.path.dirname(path)
+            if folder:
+                os.makedirs(folder, exist_ok=True)
+            with open(path, "w", encoding="utf-8") as handle:
+                handle.write(line + "\n")
+            return True
         except OSError:
             continue
-    print("could not write entry.txt", file=sys.stderr)
-    return 1
+    return False
+
+
+def main():
+    line = validate(LINE)
+    if not save(line):
+        print("failed to write entry.txt anywhere", file=sys.stderr)
+        return 1
+    print(line)
+    return 0
 
 
 if __name__ == "__main__":

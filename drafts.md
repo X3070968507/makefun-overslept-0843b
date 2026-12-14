@@ -1,18 +1,21 @@
-# Drafts — The Funniest Excuse You Overslept With
+# Oversleeping excuse — candidate lines
 
-Gate: one line, 1–120 characters. Candidates scored /10 for punch, freshness, and first-read clarity.
+Brainstormed for a one-line contest: single line, 1–120 characters.
+The winner is the one that blames the dream instead of the sleeper.
 
-| # | Candidate | Chars | Score | Verdict |
-|---|-----------|-------|-------|---------|
-| 1 | I didn't oversleep; I was in a committed relationship with my pillow and it wouldn't let go. | 92 | 7/10 | Rejected — Sweet, but pillow jokes are heavily used. |
-| 2 | My dreams had a season finale and I couldn't leave before the cliffhanger. | 74 | 8/10 | Rejected — Fresh, but no confession — feels like a caption, not an excuse. |
-| 3 | I set three alarms and my snooze button filed a restraining order. | 66 | 7/10 | Rejected — Good image, slightly busy. |
-| 4 | My bed achieved full gravitational lock and escape required a launch window. | 76 | 7/10 | Rejected — Nerdy-funny, narrower audience. |
-| 5 | I was practicing being a bear, and hibernation ran slightly over schedule. | 74 | 6/10 | Rejected — Cute but soft punchline. |
-| 6 | The sun came up without my permission, so I declined to participate. | 68 | 6/10 | Rejected — Witty, but detached from oversleeping itself. |
+## Candidates
 
-## Winner (83 chars)
+1. I did not oversleep; my dreams held me hostage and negotiated until noon. (73 chars) — chosen
+2. My bed filed a restraining order against my alarm clock, and the judge slept in.
+3. I was not late; I was method-acting as a bear in winter for authenticity.
+4. The snooze button and I are in a committed relationship; we overslept together.
+5. My pillow whispered spoilers for my dream and I simply had to see the ending.
+6. I set five alarms; they formed a union and collectively took the morning off.
+7. Gravity was extra strong today, specifically between me and the mattress.
+8. I was conserving energy for a nap later. Strategic sleeping, not oversleeping.
 
-> My alarm went off, I negotiated a ceasefire, and the peace talks lasted until noon.
+## Why the winner works
 
-Tightest escalation and the only draft with a built-in timeline joke: ceasefire, then peace talks, then noon. It admits fault, which makes it funnier as an actual excuse, and it fits the 120-character gate with room to spare.
+- It reframes oversleeping as a hostage negotiation, which is absurd and visual.
+- "Negotiated until noon" gives a clear, funny timeline without extra words.
+- At 73 characters it reads instantly and leaves the punchline room to land.

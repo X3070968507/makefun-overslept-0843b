@@ -4,13 +4,13 @@
 [![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7/X3070968507/makefun-overslept-0843b/rank.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7)
 [![reward](https://make.fun/badge/u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7/X3070968507/makefun-overslept-0843b/reward.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7)
 
-> My alarm went off, I negotiated a ceasefire, and the peace talks lasted until noon.
+> I did not oversleep; my dreams held me hostage and negotiated until noon.
 
-**83 / 120 characters · one line · gate-checked by `test_entry.py`**
+**73 / 120 characters · one line · gate-checked by `test_entry.py`**
 
 ## The angle
 
-Frames the snooze button as diplomacy: alarm as opening shot, snooze as ceasefire, oversleeping as peace talks dragging to noon. Three escalating beats in under 90 characters, and it confesses guilt while sounding almost noble.
+The sleeper is innocent here — the dream did it. Casting a good dream as a hostage-taker who drags out negotiations until noon turns a lazy morning into a tiny crime drama, and the denial up front makes the excuse funnier.
 
 Candidate lines that were drafted, scored, and rejected are in [`drafts.md`](drafts.md).
 
