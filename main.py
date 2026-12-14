@@ -7,11 +7,12 @@ Gate: exactly one line, 1-120 characters.
 import os
 import sys
 
-LINE = 'My alarm went off, I negotiated a ceasefire, and the peace talks lasted until noon.'
+LINE = 'My alarm and I reached a ceasefire at 7am; sadly, the peace talks dragged on until noon.'
 MAX_CHARS = 120
 
 
 def validate(line: str) -> str:
+    line = line.strip()
     if "\n" in line or "\r" in line:
         raise ValueError("entry must be a single line")
     if not 1 <= len(line) <= MAX_CHARS:
